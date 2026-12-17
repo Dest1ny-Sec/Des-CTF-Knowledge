@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Des-CTF-Knowledge</title><desc id="desc">从 CTF 案例提炼原理，为人和 AI 提供条件、推导与检索。</desc>
+<rect width="1200" height="360" rx="8" fill="#101d29"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,sans-serif">
+<text x="64" y="74" fill="#91b8be" font-size="19" letter-spacing="2">CTF · PRINCIPLE KNOWLEDGE BASE</text>
+<text x="64" y="148" fill="#ffffff" font-size="54" font-weight="700">Des-CTF-Knowledge</text>
+<text x="66" y="198" fill="#d1dfe2" font-size="25">从案例中提炼原理，让思路能够迁移。</text>
+<path d="M65 237H705" stroke="#52727a" stroke-width="1"/>
+<text x="66" y="282" fill="#9cb6bc" font-size="21">成立条件  →  原理  →  推导  →  适用范围</text>
+<g id="network" fill="none" stroke="#6bc8bd" stroke-width="2"><path d="M826 104L954 76L1080 137L1006 235L859 257L826 104M826 104L1006 235M954 76L1006 235M1080 137L859 257"/><circle cx="826" cy="104" r="6" fill="#c4e8e2"/><circle cx="954" cy="76" r="6" fill="#c4e8e2"/><circle cx="1080" cy="137" r="6" fill="#c4e8e2"/><circle cx="1006" cy="235" r="6" fill="#c4e8e2"/><circle cx="859" cy="257" r="6" fill="#c4e8e2"/></g>
+<text x="808" y="312" fill="#a8c6c8" font-size="18">2511 节点  /  76 原理族</text>
+</g></svg>

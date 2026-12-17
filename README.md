@@ -1,4 +1,8 @@
-# Des-CTF-Knowledge
+<p align="center">
+  <img src="assets/readme/hero.gif" alt="Des-CTF-Knowledge：从案例中提炼原理，让思路能够迁移" width="100%">
+</p>
+
+<h1 align="center">Des-CTF-Knowledge</h1>
 
 ### 原理优先的 CTF 知识库
 
@@ -131,6 +135,26 @@ Agent 先判断条件是否满足，再读取原理和推导，最后用 `not_ap
 ## 真实架构
 
 架构图中的数字和文件路径都来自当前发布层。原始 WP、脚本和附件不在公开树中，只在仓库外的导入流程中参与抽象。
+
+```mermaid
+flowchart LR
+  A["A · 仓库外材料<br/>WP / 题解"] --> B["B · 原理整理<br/>条件 · 机制 · 推导 · 范围"]
+  B --> C["C · 原理节点<br/>Markdown / JSONL"]
+  C --> D["D · 检索索引<br/>字段加权"]
+  C --> E["E · 关系图<br/>前置 / 因果 / 变体"]
+  D --> F["F · MCP / 阅读者"]
+  E --> F
+  classDef source fill:#f4f6f8,stroke:#687985,color:#202d35
+  classDef process fill:#e6f3f1,stroke:#43877c,color:#183a35
+  classDef data fill:#eaf0f8,stroke:#557aa0,color:#1b3652
+  classDef output fill:#fbf1e6,stroke:#b28555,color:#50391f
+  class A source
+  class B process
+  class C,D,E data
+  class F output
+```
+
+图中表示整理与读取流程；关系边是检索导航建议，不能单独证明因果关系。
 
 <p align="center">
   <img src="assets/readme/architecture-text.svg" width="100%" alt="Des-CTF-Knowledge 原理优先真实数据架构图">
