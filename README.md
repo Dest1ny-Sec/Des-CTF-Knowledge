@@ -136,35 +136,19 @@ Agent 先判断条件是否满足，再读取原理和推导，最后用 `not_ap
 
 架构图中的数字和文件路径都来自当前发布层。原始 WP、脚本和附件不在公开树中，只在仓库外的导入流程中参与抽象。
 
-```mermaid
-flowchart LR
-  A["A · 仓库外材料<br/>WP / 题解"] --> B["B · 原理整理<br/>条件 · 机制 · 推导 · 范围"]
-  B --> C["C · 原理节点<br/>Markdown / JSONL"]
-  C --> D["D · 检索索引<br/>字段加权"]
-  C --> E["E · 关系图<br/>前置 / 因果 / 变体"]
-  D --> F["F · MCP / 阅读者"]
-  E --> F
-  classDef source fill:#f4f6f8,stroke:#687985,color:#202d35
-  classDef process fill:#e6f3f1,stroke:#43877c,color:#183a35
-  classDef data fill:#eaf0f8,stroke:#557aa0,color:#1b3652
-  classDef output fill:#fbf1e6,stroke:#b28555,color:#50391f
-  class A source
-  class B process
-  class C,D,E data
-  class F output
-```
-
 图中表示整理与读取流程；关系边是检索导航建议，不能单独证明因果关系。
 
 <p align="center">
-  <img src="assets/readme/architecture-text.svg" width="100%" alt="Des-CTF-Knowledge 原理优先真实数据架构图">
+  <img src="assets/readme/ctf-architecture-hacker.png" width="100%" alt="CTF 知识从材料提炼为原理节点，再经索引和关系图通过 MCP 供人和 AI 读取">
 </p>
 
 ## 人和 Agent 的读取路径
 
 <p align="center">
-  <img src="assets/readme/retrieval-flow-text.svg" width="100%" alt="从观察到原理验证的人和 Agent 读取路径图">
+  <img src="assets/readme/ctf-workflow-hacker.png" width="100%" alt="观察、检索、理解和复核的原理使用流程图">
 </p>
+
+图为概念示意，终端和检索界面并非实际产品截图；具体使用方式请参照上方的 MCP 说明。
 
 ## 文件地图
 
@@ -207,10 +191,8 @@ flowchart LR
 
 | 路径 | 作用 |
 |---|---|
-| `assets/readme/architecture-text.svg` | 带文字的真实数据架构图 |
-| `assets/readme/architecture-text@2x.png` | 架构图 PNG 备用格式 |
-| `assets/readme/retrieval-flow-text.svg` | 带文字的读取流程图 |
-| `assets/readme/retrieval-flow-text@2x.png` | 读取流程图 PNG 备用格式 |
+| `assets/readme/ctf-architecture-hacker.png` | 知识整理与检索架构概念图 |
+| `assets/readme/ctf-workflow-hacker.png` | 原理读取与复核流程概念图 |
 | `LICENSE` | 项目许可证 |
 | `LICENSE.notice` | 汇编与来源说明 |
 
