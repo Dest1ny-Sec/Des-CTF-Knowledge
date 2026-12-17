@@ -1,0 +1,25 @@
+name: Knowledge CI
+
+on:
+  push:
+    paths: ['principles/**', 'tools/**', 'mcp/**', '*.md']
+  pull_request:
+    paths: ['principles/**', 'tools/**', 'mcp/**', '*.md']
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install mcp
+      - name: 原理发布层质量清洗
+        run: python3 tools/quality_pass.py
+      - name: 重新生成核心检索层
+        run: python3 tools/build_core_index.py
+      - name: 核心检索层漂移检查
+        run: python3 tools/build_core_index.py --check
+      - name: 知识库健康检查
+        run: python3 tools/selfcheck.py

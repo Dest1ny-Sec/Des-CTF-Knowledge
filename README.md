@@ -1,373 +1,187 @@
 <div align="center">
-
-<img src="assets/hero.png" width="100%" alt="Des-CTF-Knowledge — CTF 选手的第二大脑" />
-
+  <img src="assets/readme/hero-knowledge-graph.png" width="100%" alt="Des-CTF-Knowledge CTF principle knowledge base visual">
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,java,javascript,markdown,sql,linux,docker,vscode,git" alt="stacks" />
-</div>
-
-
-
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,java,javascript,markdown,sql,linux,docker,vscode,git" alt="stacks" />
-</div>
-
-<br/>
-
-<sub>覆盖 Web · 密码学 · 隐写术 · 流量分析 · 逆向 · 二进制 · 取证 · 杂项</sub>
-
-
-> ⚠️ **知识库内容仅供学习参考 · 部分内容涉及真实漏洞环境，请务必在授权环境下使用**
-
----
-
-## 它不是简单的 WP 堆叠，而是一套**为大模型 RAG 优化的 CTF 知识库**
-
-传统 CTF 知识库就是一堆 WP 链接散落各处，搜不到、找不到、用不顺。Des-CTF-Knowledge **把 1156 篇 WP + 12 类漏洞深度 + 386 场大赛索引**全部结构化 Markdown 化，天然适配大模型 RAG（AnythingLLM / Dify / RAGFlow 直接喂），是选手的第二大脑，也是 AI 的领域知识。
-
-- **1156 篇** WriteUp 全 Markdown 化，结构统一，喂给 AnythingLLM / Dify / RAGFlow 当训练语料
-- **12 类**漏洞深度文章（SQL 注入 / RCE / SSRF / SSTI / JWT / 反序列化 等）给 AI 当领域知识
-- **386 场**大赛索引，按时间 / 难度 / 类型多维检索，强网杯 / 西湖论剑 / 网鼎杯 / HITCON / SECCON / N1CTF / RCTF / 长城杯 / 羊城杯 等
+<h1 align="center">Des-CTF-Knowledge</h1>
 
 <p align="center">
-  <a href="https://github.com/Dest1ny-Sec/Des-CTF-Knowledge/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Dest1ny-Sec/Des-CTF-Knowledge?style=flat-square&color=7B2CBF&labelColor=0d1117" alt="License" /></a>
-  <a href="https://github.com/Dest1ny-Sec/Des-CTF-Knowledge/stargazers"><img src="https://img.shields.io/github/stars/Dest1ny-Sec/Des-CTF-Knowledge?style=flat-square&color=FF006E&labelColor=0d1117" alt="Stars" /></a>
-  <a href="https://github.com/Dest1ny-Sec/Des-CTF-Knowledge/commits/main"><img src="https://img.shields.io/github/last-commit/Dest1ny-Sec/Des-CTF-Knowledge?style=flat-square&color=00D4AA&labelColor=0d1117" alt="Last commit" /></a>
-  <a href="https://github.com/Dest1ny-Sec/Des-CTF-Knowledge/issues"><img src="https://img.shields.io/github/issues/Dest1ny-Sec/Des-CTF-Knowledge?style=flat-square&color=FFB3D9&labelColor=0d1117" alt="Issues" /></a>
+  <strong>面向人类与 AI Agent 的原理优先 CTF 知识库</strong><br>
+  将 CTF WP、实战语料和协议特性蒸馏为可迁移的机制节点，让 Agent 先识别成立条件，再推导验证路径。
 </p>
 
-<br/>
+<p align="center">
+  <a href="principles/CORE-NODES.md">原理正文</a> ·
+  <a href="principles/SCHEMA.md">结构契约</a> ·
+  <a href="AI-SEARCH-INDEX.md">AI 检索入口</a> ·
+  <a href="mcp/README.md">MCP 接入</a> ·
+  <a href="SKILL.md">Agent Skill</a>
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/focus-CTF%20principles-0f172a?style=flat-square" alt="CTF principle knowledge base">
+  <img src="https://img.shields.io/badge/nodes-2511-55e7ff?style=flat-square" alt="2511 principle nodes">
+  <img src="https://img.shields.io/badge/families-76-9b7cff?style=flat-square" alt="76 principle families">
+  <img src="https://img.shields.io/badge/relations-13161-ffd076?style=flat-square" alt="13161 graph relations">
+  <img src="https://img.shields.io/badge/retrieval-field--aware-34d399?style=flat-square" alt="field aware retrieval">
+</p>
 
-# 2026年最新CTF知识库 — SQL注入·RCE·文件上传·文件包含·SSRF·SSTI·JWT·PHP反序列化·命令执行·隐写术·流量分析·密码学·压缩包攻击·Web安全漏洞总结 + 历年大赛WriteUp合集 + 离线在线AI大模型RAG知识库必备 + Payload速查 + 脚本工具
+<div align="center">
+  <img src="assets/readme/principle-pulse.svg" width="100%" alt="观察、检索、原理、验证的动态流程">
+</div>
 
-> **CTF选手的第二大脑 | The Ultimate CTF Knowledge Base for AI & Human**
+<div align="center">
+  <img src="assets/readme/hero-particles.gif" width="100%" alt="动态 CTF 原理图谱背景">
+</div>
 
----
+## 项目定位
 
-## 📌 本项目有什么
+Des-CTF-Knowledge 的主题始终是 **CTF 知识库**，但发布层已经从“题解归档”升级为“原理化研究系统”。它不是 Payload 字典，也不是 WP 的简单归档：
 
-这是一套**全网最完整的CTF中文知识体系**，内容覆盖从入门到国赛的方方面面：
+- 把题解、实战语料和协议特性压缩成可复用的底层原理；
+- 把每个原理拆成成立条件、观察信号、关键不变量、失效条件和适用范围；
+- 用关系图表达前置条件、因果影响、变体和专门化路径；
+- 让人和 Agent 都能从现象出发，找到原理，再重新构造适配目标环境的验证方案。
 
-| 🧩 你需要的 | 📦 这里都有 |
-|------------|------------|
-| **漏洞原理学习** | SQL注入/RCE/文件上传/文件包含/SSRF/SSTI/JWT/PHP反序列化/PHP代码审计 — 12篇深度文章，累计2万+行 |
-| **历年大赛真题WP** | 强网杯/西湖论剑/网鼎杯/HITCON/SECCON/N1CTF/RCTF/长城杯/羊城杯等386个大赛 — **1156篇WriteUp** |
-| **做题Payload速查** | 10大类高频Payload：SQL注入/XSS/SSTI/命令执行/文件上传/XXE/SSRF/文件包含/JWT/反序列化 |
-| **现成解题脚本** | Base全家桶/RSA全场景攻击/CRC爆破/USB流量解析/盲水印/古典密码/steghide爆破等 — **50+脚本** |
-| **靶场通关WP** | ctfshow全系列(命令执行/文件上传/反序列化/SSTI/php特性) + SQLI-LABS + upload-labs |
-| **工具速查手册** | sqlmap / ffuf / Dirsearch / Wireshark / tshark / 内存取证 |
-| **AI知识库** | 全文Markdown格式，天然适配Claude/ChatGPT/AnythingLLM/Dify/RAGFlow等大模型RAG系统 |
+## 当前蒸馏成果
 
----
+| 指标 | 当前值 |
+|---|---:|
+| 蒸馏后的原理节点 | **2511** |
+| 原理族 | **76** |
+| 检索词 | **17998** |
+| 关系边 | **13161** |
+| 恢复并整理的 WP 原料 | **1669 份** |
+| WP—原理离线追溯关系 | **6991 条** |
+| 2026 增量机制草稿 | **51 条** |
+| 关系类型 | `prerequisite` · `causal` · `variant` · `specializes` |
+| 机器语义字段完整率 | **2511 / 2511** |
+| `general.boundary` | **0** |
 
-## 🚀 四种使用方式
+## 真实数据架构
 
-### 方式一：导入 AI 大模型做 RAG 知识库（⭐推荐）
+<div align="center">
+  <img src="assets/readme/architecture.svg" width="100%" alt="Des-CTF-Knowledge 真实 CTF 数据架构图">
+</div>
 
-这是本项目相比其他CTF资源的**最大优势**——所有内容都是 Markdown 纯文本，AI 可以直接理解。
+这张图展示的是仓库当前真实的数据流，而不是装饰性概念图：
+
+1. **WP 原料层**：1669 份恢复材料与 51 条 2026 增量机制草稿，保留在离线材料层。
+2. **蒸馏编译层**：导入、清洗、去重、标题归一化、原理族归类和五段正文生成。
+3. **核心原理层**：2511 个节点、76 个原理族；每个节点同时生成机器语义字段。
+4. **检索与关系层**：生成 v4 字段感知索引和 v3 有向关系图。
+5. **使用层**：通过 MCP、Markdown、JSON 和 JSONL 服务 CTF 研究与 Agent 推理。
+
+WP 原料、证据映射和质量审计不会混入默认原理正文；它们用于蒸馏、追溯和质量控制。
+
+## 为什么它不只是 WP 集合
+
+- **从案例变成机制**：WP 只提供材料，发布层保留的是输入、状态、边界和结果之间可迁移的关系。
+- **从 Payload 变成推理入口**：节点优先描述观察信号、不变量、失效条件和适用范围，不把固定字符串当成答案。
+- **从平面目录变成关系图**：原理之间存在前置、因果、变体和专门化路径，可以继续向组合机制扩展。
+- **从人工阅读变成 Agent 可用接口**：同一份核心数据同时提供 Markdown、JSON、JSONL、字段索引、关系图和 MCP。
+- **从“数量多”变成可审计**：1669 份 WP 原料、6991 条离线追溯关系、2511 个 curated 节点和完整自检均可单独核查。
+
+## 一个原理节点包含什么
+
+人类阅读层保持五段式：
+
+| 段落 | 关注点 |
+|---|---|
+| 案例范围 | 这个原理属于什么机制族，边界在哪里 |
+| 成立条件 | 输入、状态、权限、版本和解析前提 |
+| 原理 | 现象背后的底层关系 |
+| 证据与推导 | 如何从观察信号验证并迁移 |
+| 适用范围 | 可以迁移到哪里，哪些情况必须排除 |
+
+机器读取层额外提供：
+
+- `observables`：优先寻找的信号和状态差异；
+- `invariants`：跨实例、跨变体必须保持的关系；
+- `failure_modes`：哪些反例会让原理失效；
+- `not_applicable_when`：明确排除错误迁移；
+- `retrieval_summary`：让 Agent 先筛选，再读取完整节点。
+
+## CTF 原理图谱
+
+<div align="center">
+  <img src="assets/readme/graph-network.png" width="100%" alt="原理节点关系图视觉">
+</div>
+
+关系图不是漏洞证明，而是 CTF 研究时从一个机制继续寻找前置条件、变体和组合路径的导航：
+
+- `prerequisite`：建议先确认的输入、状态、身份或边界；
+- `causal`：可能的状态原因到结果或跨层影响；
+- `variant`：同一机制族内的边界和实现变体；
+- `specializes`：从通用机制扩展到增加具体限定的专门化节点。
+
+<div align="center">
+  <img src="assets/readme/agent-principle-flow.png" width="86%" alt="Agent 读取原理节点的视觉流程">
+</div>
+
+## Agent 使用路径
+
+```text
+观察到信号、边界或状态变化
+        ↓
+search(query, family?)
+        ↓
+read_principle(node_id)
+        ↓
+related_principles(node_id, relation_type?)
+        ↓
+按成立条件、不变量和不适用范围重新验证
+```
+
+## MCP 接入
 
 ```bash
-# Step 1: 克隆到本地
-git clone https://github.com/<your-username>/CTF-Knowledge-Base-2026.git
-
-# Step 2: 导入你用的 AI 平台
+python3 mcp/server.py
 ```
 
-| AI 平台 | 导入方法 | 效果 |
-|---------|---------|------|
-| **Claude Code / Claude Desktop** | 直接设置工作目录为本项目，AI 自动读取 `AI-SEARCH-INDEX.md` | 🥇 最佳体验 |
-| **ChatGPT** | 对话中直接拖入 `.md` 文件，或上传到 MyGPTs 知识库 | 单文件 |
-| **AnythingLLM** | 新建 Workspace → Upload → 选中本项目目录 | 全量索引 |
-| **Dify / FastGPT** | 知识库 → 导入文档 → 批量上传 `.md` 文件 | 全量索引 |
-| **RAGFlow** | 创建知识库 → 上传文件夹 → 选择通用嵌入模型 | 全量索引 |
-| **Cherry Studio** | 知识库 → 导入 → 添加文件夹 | 全量索引 |
+提供以下工具：
 
-```yaml
-# RAG 平台推荐分块配置
-分块大小: 1000-1500 tokens
-重叠: 200 tokens
-索引模式: 高质量嵌入
-检索 top_k: 5-8
-```
+| 工具 | 用途 |
+|---|---|
+| `search` | 按机制、条件、观察信号、不变量和失效条件检索 |
+| `read_principle` | 读取完整原理节点 |
+| `related_principles` | 查询同族节点和有向关系，可按类型筛选 |
+| `list_families` | 查看原理族统计 |
+| `health` | 检查核心库、索引和关系图状态 |
 
-**AI 提问示例：**
+当前检索模式是可复现的 `field-aware-lexical`：标题与别名用于定位，摘要、观察信号、不变量、成立条件和失效条件用于排序。后续可以在不改变节点契约的情况下接入 embedding 或 reranker。
 
-```
-✅ "目标是一道PHP反序列化CTF题，已知存在wakeup绕过，帮我梳理完整利用链"
-✅ "找一下2022-2025年所有涉及SQL二次注入的大赛WP"
-✅ "给我一个文件上传.htaccess绕过的最新Payload"
-✅ "这道题png图片打不开，帮我用CRC爆破修复宽高"
-✅ "总结了什么SSRF打Redis的利用方式？"
-```
+## 文件入口
 
----
+| 层 | 文件 | 作用 |
+|---|---|---|
+| 人类正文 | [principles/CORE-NODES.md](principles/CORE-NODES.md) | 五段式原理正文 |
+| 机器全集 | [principles/CORE-NODES.json](principles/CORE-NODES.json) | 完整节点结构 |
+| 流式读取 | [principles/CORE-NODES.jsonl](principles/CORE-NODES.jsonl) | 一行一个节点 |
+| 检索索引 | [principles/RETRIEVAL-INDEX.json](principles/RETRIEVAL-INDEX.json) | 字段感知倒排索引 |
+| 关系图 | [principles/PRINCIPLE-GRAPH.json](principles/PRINCIPLE-GRAPH.json) | 前置、因果、变体和专门化关系 |
+| 结构契约 | [principles/SCHEMA.md](principles/SCHEMA.md) | 节点字段、图语义和读取顺序 |
+| MCP 网关 | [mcp/server.py](mcp/server.py) | 给 Agent 调用 |
+| 研究台账 | [principles/2026-RESEARCH-LEDGER.md](principles/2026-RESEARCH-LEDGER.md) | 公开出处和导入边界 |
 
-### 方式二：打CTF比赛时当场查
+## 设计边界
+
+- 默认检索层不包含 WP 原文、Payload、脚本、旗标、密钥或题目结果。
+- 材料层可以辅助抽象和追溯，但不要求一个原理必须对应一篇 WP。
+- 原理节点描述机制，不承诺固定地址、版本或过滤细节可以直接复用。
+- 所有迁移都必须重新确认目标环境中的成立条件和失效条件。
+
+## 本地校验
 
 ```bash
-# 进入项目目录
-cd CTF-Knowledge-Base-2026/
-
-# 快速定位：先看全局索引
-cat AI-SEARCH-INDEX.md | grep -i "你遇到的问题"
-
-# 按漏洞类型搜文章
-grep -rn "SQL注入\|RCE\|SSRF" --include="*.md" .
-
-# 搜Payload（最常用！）
-grep -A 20 "SQL注入" PAYLOAD-CHEATSHEET.md
-
-# 搜历年同类题目WP
-grep -rl "反序列化\|wakeup" CTF大赛WP集合/articles/ | head -10
-
-# 需要某个脚本，直接去对应目录
-ls CTF常用脚本及工具/CRC32校验爆破/
-python3 CTF常用脚本及工具/CRC32校验爆破/crc32.py
+python3 tools/refine_publication.py
+python3 tools/build_core_index.py
+python3 tools/build_core_index.py --check
+python3 tools/publication_audit.py
+python3 tools/selfcheck.py
 ```
 
----
+完整结构说明见 [principles/SCHEMA.md](principles/SCHEMA.md)，质量快照见 [QUALITY-REPORT.md](QUALITY-REPORT.md)，版本记录见 [CHANGELOG.md](CHANGELOG.md)。
 
-### 方式三：系统学习Web安全
+## 许可证
 
-按推荐顺序阅读核心文章：
-
-```
-第一轮（基础）:
-  1. SQL.md              → 联合注入 → 报错注入 → 盲注
-  2. 命令执行.md          → system/passthru → 反弹shell → disable_functions绕过
-  3. 文件上传漏洞.md       → 一句话木马 → MIME绕过 → 解析漏洞
-
-第二轮（进阶）:
-  4. 文件包含.md           → php伪协议 → 日志包含 → session包含
-  5. SSRF漏洞.md           → gopher打Redis → FastCGI → DNS-rebinding
-  6. php代码审计.md        → 弱类型 → 变量覆盖 → preg_match绕过
-
-第三轮（高级）:
-  7. PHP反序列化漏洞总结.md  → POP链 → phar → 字符逃逸 → 原生类
-  8. SSTI.md              → Jinja2 → Flask → __subclasses__链
-  9. JWT.md               → None算法 → 密钥爆破 → KID注入
-
-Misc方向:
-  10. 图片隐写.md          → LSB → 宽高爆破 → 盲水印
-  11. 压缩包总结.md         → CRC爆破 → 明文攻击 → 伪加密
-  12. 音频隐写.md           → 频谱 → DTMF → MP3Stego
-```
-
-配合 `WP汇总/` 中的靶场WP动手实操，每学一个专题就去靶场打对应题目。
-
----
-
-### 方式四：搭建团队共享知识库
-
-```bash
-# 1. 部署 Dify / RAGFlow（Docker一键部署）
-docker-compose -f dify/docker-compose.yaml up -d
-
-# 2. 创建团队知识库，批量导入本项目所有 .md 文件
-
-# 3. 团队成员通过 Web UI 或 API 查询
-curl -X POST http://your-dify/api/chat \
-  -H "Authorization: Bearer $API_KEY" \
-  -d '{"query": "如何绕过disable_functions执行命令？"}'
-
-# 4. 新大赛WP持续积累——团队每打一场比赛就把WP加到对应目录
-```
-
----
-
-## 📂 完整目录结构
-
-```
-CTF-Knowledge-Base-2026/
-│
-├── README.md                          # 你在看这个
-├── AI-SEARCH-INDEX.md                 # ⭐ AI Agent 全局检索索引（AI优先读这个）
-├── PAYLOAD-CHEATSHEET.md              # ⭐ 10大类高频Payload速查表（做题直接翻）
-├── LICENSE                            # MIT
-│
-├── 【Web漏洞深度文章 — 12篇】
-├── SQL.md                             # SQL注入 (2611行)
-├── 命令执行.md                        # 命令执行/RCE (3463行)
-├── 文件上传漏洞.md                    # 文件上传总结 (2115行)
-├── 文件包含.md                        # 文件包含/LFI (2617行)
-├── SSRF漏洞.md                        # SSRF (1882行)
-├── PHP反序列化漏洞总结.md             # PHP反序列化 (6959行⭐最大)
-├── php代码审计.md                     # PHP代码审计 (1641行)
-├── SSTI.md                            # 服务器模板注入
-├── JWT.md                             # JWT攻击
-│
-├── 【Misc方向文章 — 3篇】
-├── 图片隐写.md                        # 图片隐写术
-├── 音频隐写.md                        # 音频隐写术
-├── 压缩包总结.md                      # 压缩包攻击
-│
-├── 【脚本工具 — 50+】
-├── CTF常用脚本及工具/
-│   ├── SCRIPTS-INDEX.md               #   脚本速查索引
-│   ├── RSA综合脚本利用/               #   RSA全场景攻击脚本集
-│   ├── Base/                          #   Base全家桶 (B16/B32/B64/B85/隐写/异或)
-│   ├── CRC32校验爆破/                 #   CRC32爆破 1-5字节
-│   ├── usb流量/                       #   USB键盘/鼠标流量解析
-│   ├── TTL隐写/                       #   TTL值编解码
-│   ├── 频域盲水印/                    #   图片频域盲水印
-│   ├── 图片爆破宽高/                  #   PNG IHDR宽高CRC修复
-│   ├── steghide爆破密码/              #   steghide字典爆破
-│   ├── 字节转二维码/                  #   01矩阵→二维码
-│   ├── RGB转图片/                     #   RGB元组→图片
-│   ├── 文件异或/                      #   文件XOR操作
-│   ├── 日志匹配/                      #   LFI日志包含后关键词提取
-│   ├── 进制互相转换/                  #   多进制转换器
-│   ├── 双参数爆破脚本/                #   Web双参数fuzz
-│   ├── md5爆破/                       #   MD5带通配符还原
-│   ├── 维吉尼亚加密/                  #   维吉尼亚加解密
-│   ├── 变异凯撒/                      #   凯撒密码变体
-│   ├── ... (40+更多)
-│   └── python-note.md                 #   Python CTF常用代码笔记
-│
-├── 【历年大赛WP — 1156篇】
-├── CTF大赛WP集合/
-│   └── articles/                      #   386个大赛的1156篇WP
-│       ├── 强网杯_xxx.md              #   ← 按大赛名+题名命名
-│       ├── 西湖论剑_xxx.md
-│       ├── HITCON_xxx.md
-│       ├── ...（共1156个文件）
-│
-├── 【靶场WP — 10+套】
-├── WP汇总/
-│   ├── ctfshow-命令执行wp.md          #   ctfshow命令执行全系列
-│   ├── ctfshow-文件上传wp.md          #   ctfshow文件上传全系列
-│   ├── CTfshow-反序序列化wp.md        #   ctfshow反序列化全系列
-│   ├── ctfshow-SSTI.md                #   ctfshow SSTI系列
-│   ├── ctfshow-php特性.md             #   ctfshow PHP特性系列
-│   ├── 各大靶场WP汇总.md              #   SQLI-LABS等
-│   ├── ssti入门知识点.md              #   SSTI入门到进阶
-│   ├── Nodejs/                         #   Nodejs原型链污染
-│   ├── XSS/                            #   XSS专项
-│   ├── 代码审计/                       #   代码审计专项
-│   ├── 文件包含/                       #   文件包含专项
-│   └── 文件上传/                       #   文件上传专项
-│
-└── 【工具速查 — 6篇】
-    └── 工具使用/
-        ├── sqlmap-Cheat-Sheet.md       #   sqlmap命令速查
-        ├── ffuf的使用.md               #   ffuf fuzz速查
-        ├── Dirsearch.md                #   Dirsearch目录扫描
-        ├── Wireshark使用.md            #   Wireshark流量分析
-        ├── tshark使用.md               #   tshark命令行分析
-        └── 内存取证秒杀所有命令.md      #   Volatility内存取证
-```
-
----
-
-## 📊 关键词地图（搜什么都能找到）
-
-```
-Web漏洞:    SQL注入 · MySQL注入 · 联合注入 · 报错注入 · 堆叠注入 · 盲注 · 布尔盲注 ·
-            时间盲注 · 宽字节注入 · 二次注入 · DNS注入 · WAF绕过 · 命令执行 · RCE ·
-            反弹shell · 无回显 · disable_functions · 无字母RCE · 文件上传 ·
-            WebShell · 一句话木马 · 图片马 · .htaccess · 解析漏洞 · 条件竞争 ·
-            文件包含 · LFI · RFI · php伪协议 · php://filter · php://input ·
-            data:// · expect:// · 日志包含 · session包含 · 临时文件包含 ·
-            SSRF · gopher协议 · dict协议 · Redis未授权 · FastCGI · DNS-rebinding ·
-            SSTI · Flask · Jinja2 · Twig · Smarty · PHP反序列化 · POP链 ·
-            phar反序列化 · wakeup绕过 · 字符逃逸 · 原生类 · SoapClient ·
-            JWT · None算法 · 密钥爆破 · KID注入 · JKU · XSS · CSRF · XXE ·
-            Nodejs原型链污染 · PHP代码审计 · 弱类型 · MD5碰撞 · preg_match绕过
-
-Misc/隐写:  图片隐写 · LSB隐写 · PNG结构 · IHDR · GIF隐写 · JPG隐写 · 盲水印 ·
-            频域水印 · 音频隐写 · 频谱 · 波形 · DTMF · SSTV · MP3Stego · SilentEye ·
-            压缩包攻击 · ZIP明文攻击 · CRC爆破 · 伪加密 · RAR · 流量分析 ·
-            pcap · USB流量 · TTL隐写 · 曼彻斯特编码 · 内存取证 · Volatility
-
-密码学:     RSA · AES · DES · MD5 · SHA · Base64 · Base32 · Base16 · Base85 ·
-            凯撒密码 · 维吉尼亚密码 · 四方密码 · Nihilist · rot13 · Brainfuck ·
-            键盘密码 · 进制转换 · 异或 · 古典密码
-
-逆向:       Reverse · xor · 文件异或 · APP逆向 · jadx · 二进制
-
-综合:       CTF · Capture The Flag · 网络安全 · 信息安全 · 渗透测试 · Web安全 ·
-            WriteUp · WP · 靶场 · ctfshow · 知识库 · RAG · AI大模型 · LLM
-```
-
----
-
-## ❓ 常见问题
-
-**Q: 这么多文件，AI 能全部读完吗？**
-A: AI 不会一次性读全部文件。`AI-SEARCH-INDEX.md` 是索引文件（仅250行），AI 先读它定位到具体文章，再按需读取。大文件（如 PHP反序列化 6959行）配有 `.idx.md` 索引，AI 可以用 `Read offset=行号 limit=行数` 精准分段读取。
-
-**Q: 和其他的CTF知识库有什么区别？**
-A: ① 全 Markdown 格式，天然适配 AI/RAG 系统 ② 1156篇大赛WP，数量最多 ③ 每篇文章都带 `.idx.md` 分段索引，AI友好 ④ 50+ 脚本工具即开即用
-
-**Q: 文章内容更新到什么时候？**
-A: 核心漏洞文章覆盖经典技术，WP 收录持续到2025年底，2026年新比赛会持续更新。
-
-**Q: 我是新手，应该从哪里开始？**
-A: 建议看上方「方式三：系统学习Web安全」的推荐阅读顺序，从 SQL注入 开始，配合靶场WP动手练习。
-
----
-
-## 🔄 更新计划
-
-- [x] 12大核心漏洞专题文章
-- [x] 1156篇历年大赛WP
-- [x] 10大类Payload速查表
-- [x] 50+ 脚本工具
-- [x] AI 全局检索索引
-- [ ] 持续收录2026年新大赛WP
-- [ ] Java反序列化漏洞专题
-- [ ] Go/Node.js安全专题
-- [ ] 部分文章英文翻译
-
----
-
-## ⚠️ 免责声明
-
-本项目仅供**网络安全学习、CTF竞赛训练、授权安全测试**使用。
-
-- ❌ 严禁将其中技术用于未授权的攻击行为
-- ⚠️ 使用本项目即表示你同意遵守所在地法律法规
-- 📎 工具脚本来源于公开收集，版权归原作者所有
-- 📎 WP 文章来源于互联网公开渠道（ctfiot.com 等），仅供学习参考
-
----
-
-## 📄 License
-
-本项目采用 [MIT License](LICENSE)。知识文章和脚本可自由使用、修改、分发，需保留原作者署名。
-
----
-
-## ⭐ 支持项目
-
-**如果你觉得这个项目对你有帮助，请给一个 Star ⭐！**
-
-- 🔖 **Star** — 收藏到你的仓库列表，随时能找到
-- 👀 **Watch** — 订阅更新通知，新WP/文章第一时间知道
-- 🍴 **Fork** — 二次开发你专属的CTF知识库
-- 📢 **Share** — 分享给队友和CTF群，一起进步
-- 🐛 **Issue / PR** — 发现错误或想补充内容？欢迎提交！
-
-> 🌟 **每一颗 Star 都是我持续更新的动力！**
-> 如果这个项目帮你解出了某道CTF题，欢迎在 Issue 区留言 🙏
-
----
-
-## 🙏 致谢
-
-- 🧑‍💻 所有 WP 原作者和 CTF 出题人
-- 🌐 [ctfiot.com](https://www.ctfiot.com) — WP 主要来源
-- 🎯 各靶场平台：ctfshow、SQLI-LABS、upload-labs、BUUCTF、BugKu
-- 🤖 Claude Code — AI 辅助整理与索引构建
-- ⭐ **每一个 Star 的你！**
-
-## 📜 License
-
-[MIT](LICENSE) — 自由使用，欢迎引用与二次整理。
+项目汇编、组织及维护者原创内容采用 [MIT License](LICENSE)。
