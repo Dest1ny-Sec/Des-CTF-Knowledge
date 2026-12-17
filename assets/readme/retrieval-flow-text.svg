@@ -1,37 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 430" role="img" aria-labelledby="title desc">
-  <title id="title">从观察到原理验证的读取路径</title>
-  <desc id="desc">人或 Agent 观察信号，检索机制节点，读取成立条件和不变量，再做目标环境验证。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 620" role="img" aria-labelledby="title desc">
+  <title id="title">人和 Agent 的原理读取路径</title>
+  <desc id="desc">从题面观察开始，经过字段检索、完整节点、关系扩展和条件复核，最终输出可迁移的验证思路。</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1221"/><stop offset="1" stop-color="#171936"/></linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54e8ff"/><stop offset=".5" stop-color="#9d7dff"/><stop offset="1" stop-color="#ffd47e"/></linearGradient>
-    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#72e6ff"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#171737"/></linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".08"/></pattern>
+    <marker id="arrow" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto"><path d="M0 0L12 4L0 8Z" fill="#67e8f9"/></marker>
     <style>
-      .title{font:700 28px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#f7fbff}
-      .head{font:700 22px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#ffffff}
-      .body{font:400 15px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#a9bfd9}
-      .small{font:400 13px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#829fc1}
+      text{font-family:'JetBrains Mono','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}
+      .title{font-size:30px;font-weight:700;fill:#f8fafc}
+      .subtitle{font-size:15px;fill:#a8bad4}
+      .step{font-size:18px;font-weight:700;fill:#f8fafc}
+      .body{font-size:13px;fill:#c1d0e4}
+      .muted{font-size:12px;fill:#8fa6c3}
+      .small{font-size:11px;fill:#8be9f7}
     </style>
   </defs>
-  <rect width="1500" height="430" rx="30" fill="url(#bg)"/>
-  <text x="64" y="58" class="title">同一个节点如何被人和 Agent 读取</text>
-  <path d="M150 215H1350" stroke="#2b3b5d" stroke-width="6" stroke-linecap="round"/>
-  <path d="M150 215H1350" stroke="url(#line)" stroke-width="3" stroke-dasharray="14 18" marker-end="url(#arrow)">
-    <animate attributeName="stroke-dashoffset" from="0" to="-320" dur="4s" repeatCount="indefinite"/>
+
+  <rect width="1680" height="620" rx="28" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1632" height="572" rx="22" fill="url(#grid)"/>
+  <text x="66" y="70" class="title">从观察到验证：同一个原理如何被读懂和复用</text>
+  <text x="66" y="101" class="subtitle">先判断成立条件，再读取机制；关系图只负责导航，最终结论必须回到目标环境复核。</text>
+
+  <!-- input actors -->
+  <rect x="66" y="170" width="210" height="150" rx="14" fill="#082b3a" stroke="#22d3ee" stroke-width="2"/>
+  <text x="88" y="212" class="step">人 / Agent</text>
+  <text x="88" y="250" class="body">题面、日志、代码、流量</text>
+  <text x="88" y="280" class="body">输入 · 状态 · 权限 · 边界</text>
+  <text x="88" y="305" class="muted">先提取信号，不先猜 Payload</text>
+
+  <path d="M276 245H320" fill="none" stroke="#67e8f9" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- steps -->
+  <g>
+    <rect x="322" y="150" width="230" height="190" rx="14" fill="#0b2a2b" stroke="#34d399" stroke-width="2"/>
+    <text x="346" y="195" class="step">01 · 提取信号</text>
+    <text x="346" y="238" class="body">输入形态</text>
+    <text x="346" y="266" class="body">解析/转换阶段</text>
+    <text x="346" y="294" class="body">状态变化与权限边界</text>
+    <text x="346" y="322" class="muted">query = 现象 + 条件</text>
+  </g>
+  <path d="M552 245H590" fill="none" stroke="#67e8f9" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="592" y="150" width="230" height="190" rx="14" fill="#102c43" stroke="#60a5fa" stroke-width="2"/>
+    <text x="616" y="195" class="step">02 · search</text>
+    <text x="616" y="238" class="body">标题 / 别名定位</text>
+    <text x="616" y="266" class="body">观察信号加权</text>
+    <text x="616" y="294" class="body">条件与失效模式排序</text>
+    <text x="616" y="322" class="muted">field-aware-lexical</text>
+  </g>
+  <path d="M822 245H860" fill="none" stroke="#67e8f9" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="862" y="150" width="230" height="190" rx="14" fill="#211b42" stroke="#a78bfa" stroke-width="2"/>
+    <text x="886" y="195" class="step">03 · read_principle</text>
+    <text x="886" y="238" class="body">成立条件</text>
+    <text x="886" y="266" class="body">原理与不变量</text>
+    <text x="886" y="294" class="body">证据与最小推导</text>
+    <text x="886" y="322" class="muted">读完整五段正文</text>
+  </g>
+  <path d="M1092 245H1130" fill="none" stroke="#67e8f9" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="1132" y="150" width="230" height="190" rx="14" fill="#2a2039" stroke="#c084fc" stroke-width="2"/>
+    <text x="1156" y="195" class="step">04 · related</text>
+    <text x="1156" y="238" class="body">前置条件</text>
+    <text x="1156" y="266" class="body">因果影响</text>
+    <text x="1156" y="294" class="body">变体与专门化</text>
+    <text x="1156" y="322" class="muted">沿图扩展，不盲目发散</text>
+  </g>
+  <path d="M1362 245H1400" fill="none" stroke="#fbbf24" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="1402" y="150" width="210" height="190" rx="14" fill="#3a2815" stroke="#fbbf24" stroke-width="2"/>
+    <text x="1426" y="195" class="step">05 · re-check</text>
+    <text x="1426" y="238" class="body">条件是否仍成立</text>
+    <text x="1426" y="266" class="body">不变量是否保留</text>
+    <text x="1426" y="294" class="body">失败模式是否触发</text>
+    <text x="1426" y="322" class="muted">输出迁移思路</text>
+  </g>
+
+  <path d="M300 430H1510" fill="none" stroke="url(#path)" stroke-width="3" stroke-dasharray="10 16" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="0" to="-260" dur="4s" repeatCount="indefinite"/>
   </path>
-  <g fill="#0e1c32" stroke-width="3">
-    <circle cx="190" cy="215" r="62" stroke="#55e9ff"/><circle cx="500" cy="215" r="62" stroke="#66d7ff"/><circle cx="810" cy="215" r="62" stroke="#a181ff"/><circle cx="1120" cy="215" r="62" stroke="#ffd178"/>
-  </g>
-  <g text-anchor="middle">
-    <text x="190" y="208" class="head">观察</text><text x="190" y="236" class="body">输入 / 状态 / 边界</text>
-    <text x="500" y="208" class="head">检索</text><text x="500" y="236" class="body">标题 / 别名 / 信号</text>
-    <text x="810" y="208" class="head">读取</text><text x="810" y="236" class="body">条件 / 原理 / 不变量</text>
-    <text x="1120" y="208" class="head">验证</text><text x="1120" y="236" class="body">对照 / 适配 / 失效</text>
-  </g>
-  <g stroke="#6382a6" stroke-width="1.5" fill="none">
-    <path d="M190 145V105M500 145V105M810 145V105M1120 145V105"/><path d="M190 285V325M500 285V325M810 285V325M1120 285V325"/>
-  </g>
-  <g text-anchor="middle" class="small">
-    <text x="190" y="94">看见什么变化？</text><text x="500" y="94">属于哪类机制？</text><text x="810" y="94">什么条件必须成立？</text><text x="1120" y="94">换环境还成立吗？</text>
-    <text x="190" y="352">observe</text><text x="500" y="352">search</text><text x="810" y="352">reason</text><text x="1120" y="352">re-check</text>
-  </g>
+  <text x="66" y="438" class="small">输出不是固定 Payload，而是：目标边界 → 必要条件 → 可观察信号 → 最小验证 → 不适用情况</text>
+  <rect x="66" y="470" width="1548" height="82" rx="14" fill="#111d31" stroke="#64748b" stroke-width="1.5"/>
+  <text x="92" y="506" class="step">结果</text>
+  <text x="190" y="506" class="body">面对新版本、新框架或新题型，Agent 可以重新组合原理节点，而不是照抄历史案例。</text>
+  <text x="190" y="532" class="muted">MCP：search → read_principle → related_principles　|　人：索引 → 节点 → 关系图 → 目标环境复核</text>
 </svg>

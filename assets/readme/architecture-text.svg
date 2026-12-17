@@ -1,84 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
-  <title id="title">Des-CTF-Knowledge 原理优先数据架构</title>
-  <desc id="desc">离线材料经过原理抽象、节点编译、检索索引和关系图，最后通过 MCP 提供给人和 Agent。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 940" role="img" aria-labelledby="title desc">
+  <title id="title">Des-CTF-Knowledge 原理优先真实数据架构</title>
+  <desc id="desc">外部材料经过原理编译进入公开节点，再生成字段检索索引和有向关系图，最后通过 MCP 服务人和 Agent。</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091321"/><stop offset="1" stop-color="#151d36"/></linearGradient>
-    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4de2ff"/><stop offset="1" stop-color="#8b7cff"/></linearGradient>
-    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffcf77"/><stop offset="1" stop-color="#ff9b72"/></linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9eb8dd" stroke-opacity=".07"/></pattern>
-    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#66e5ff"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#111a35"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".08"/></pattern>
+    <marker id="arrow" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto"><path d="M0 0L12 4L0 8Z" fill="#67e8f9"/></marker>
+    <marker id="arrow-amber" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto"><path d="M0 0L12 4L0 8Z" fill="#fbbf24"/></marker>
     <style>
-      .title{font:700 34px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#f7fbff}
-      .subtitle{font:400 17px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#a8bdd8}
-      .step{font:700 22px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#f8fcff}
-      .metric{font:700 28px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#ffffff}
-      .body{font:400 16px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#b6c8df}
-      .small{font:400 14px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#8ea8c7}
-      .note{font:600 16px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#ffd787}
+      text{font-family:'JetBrains Mono','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}
+      .title{font-size:32px;font-weight:700;fill:#f8fafc}
+      .subtitle{font-size:16px;fill:#a8bad4}
+      .region{font-size:13px;font-weight:700;letter-spacing:1px}
+      .step{font-size:20px;font-weight:700;fill:#f8fafc}
+      .metric{font-size:30px;font-weight:700;fill:#ffffff}
+      .label{font-size:14px;fill:#c1d0e4}
+      .muted{font-size:12px;fill:#8fa6c3}
+      .note{font-size:15px;font-weight:600;fill:#fde68a}
+      .arrow-label{font-size:12px;font-weight:600;fill:#8be9f7}
     </style>
   </defs>
-  <rect width="1600" height="980" rx="32" fill="url(#bg)"/>
-  <rect x="24" y="24" width="1552" height="932" rx="28" fill="url(#grid)"/>
-  <text x="72" y="78" class="title">Des-CTF-Knowledge · 原理优先的真实数据架构</text>
-  <text x="72" y="112" class="subtitle">材料只负责提供案例线索；公开知识层只发布可迁移的机制、成立条件、证据和边界。</text>
 
-  <g stroke="url(#cyan)" stroke-width="4" fill="none" marker-end="url(#arrow)">
-    <path d="M310 330H360"/><path d="M610 330H660"/><path d="M910 330H960"/><path d="M1210 330H1260"/>
-  </g>
-  <g stroke="#ffce78" stroke-width="3" fill="none" stroke-dasharray="10 10" marker-end="url(#arrow)">
-    <path d="M235 505C235 700 1365 700 1365 505"/>
-  </g>
+  <rect width="1680" height="940" rx="28" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1632" height="892" rx="22" fill="url(#grid)"/>
+  <text x="70" y="76" class="title">Des-CTF-Knowledge · 原理优先的真实数据架构</text>
+  <text x="70" y="108" class="subtitle">材料只提供案例线索；公开层只发布可迁移的机制、条件、推导和关系。</text>
 
-  <g transform="translate(60 190)">
-    <rect width="250" height="285" rx="22" fill="#101e35" stroke="#557795" stroke-width="2"/>
-    <text x="24" y="46" class="step">01 · 离线材料层</text>
-    <text x="24" y="95" class="metric">不提交</text><text x="24" y="124" class="body">WP / 题解 / Payload</text>
-    <text x="24" y="172" class="body">只在仓库外临时导入</text><text x="24" y="200" class="body">不进入公开发布树</text>
-    <text x="24" y="248" class="small">本地导入边界 · 不提交</text>
+  <g stroke="url(#flow)" stroke-width="4" fill="none" marker-end="url(#arrow)" stroke-linecap="round">
+    <path d="M330 340H370"/><path d="M650 340H690"/><path d="M970 340H1010"/><path d="M1290 340H1330"/>
+  </g>
+  <g class="arrow-label" text-anchor="middle">
+    <text x="350" y="316">抽象</text><text x="670" y="316">编译</text><text x="990" y="316">索引</text><text x="1310" y="316">接入</text>
   </g>
 
-  <g transform="translate(360 165)">
-    <rect width="250" height="335" rx="22" fill="#112543" stroke="#4d91bc" stroke-width="2"/>
-    <text x="24" y="46" class="step">02 · 原理抽象层</text>
-    <text x="24" y="96" class="body">按机制拆分，而不是抄写</text><text x="24" y="124" class="body">输入 → 状态 → 边界 → 结果</text>
-    <text x="24" y="174" class="body">去重 · 归族 · 术语归一</text><text x="24" y="202" class="body">剥离题名、脚本和固定值</text>
-    <text x="24" y="252" class="body">生成五段式正文</text><text x="24" y="280" class="body">生成机器语义字段</text>
-    <text x="24" y="316" class="small">tools/rewrite_principles_v4.py</text>
+  <!-- boundaries -->
+  <rect x="48" y="160" width="288" height="410" rx="18" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="9 6"/>
+  <text x="68" y="187" class="region" fill="#fbbf24">LOCAL / NOT PUBLISHED</text>
+  <rect x="350" y="160" width="288" height="410" rx="18" fill="none" stroke="#34d399" stroke-width="1.5" stroke-dasharray="9 6"/>
+  <text x="370" y="187" class="region" fill="#34d399">TRANSFORM</text>
+  <rect x="652" y="160" width="288" height="410" rx="18" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="9 6"/>
+  <text x="672" y="187" class="region" fill="#22d3ee">PUBLIC KNOWLEDGE</text>
+  <rect x="954" y="160" width="368" height="410" rx="18" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="9 6"/>
+  <text x="974" y="187" class="region" fill="#a78bfa">RETRIEVAL / GRAPH</text>
+  <rect x="1336" y="160" width="296" height="410" rx="18" fill="none" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="9 6"/>
+  <text x="1356" y="187" class="region" fill="#fb7185">CONSUMERS</text>
+
+  <!-- components -->
+  <g>
+    <rect x="72" y="220" width="240" height="300" rx="14" fill="#0f1c31" stroke="#fbbf24" stroke-width="2"/>
+    <text x="92" y="260" class="step">01 · 输入边界</text>
+    <text x="92" y="310" class="metric">不提交</text>
+    <text x="92" y="350" class="label">WP / 题解 / Payload</text>
+    <text x="92" y="386" class="label">脚本 / 附件 / 题目结果</text>
+    <text x="92" y="438" class="label">仅在仓库外临时参与</text>
+    <text x="92" y="470" class="label">抽象与审计</text>
+    <text x="92" y="500" class="muted">materials/README.md</text>
+  </g>
+  <g>
+    <rect x="374" y="220" width="240" height="300" rx="14" fill="#0b2a2b" stroke="#34d399" stroke-width="2"/>
+    <text x="394" y="260" class="step">02 · 原理编译</text>
+    <text x="394" y="312" class="label">清洗 · 去重 · 归族</text>
+    <text x="394" y="348" class="label">输入 → 状态 → 边界</text>
+    <text x="394" y="384" class="label">→ 可观察结果</text>
+    <text x="394" y="436" class="label">五段式正文</text>
+    <text x="394" y="468" class="label">机器语义字段</text>
+    <text x="394" y="500" class="muted">tools/rewrite_principles_v4.py</text>
+  </g>
+  <g>
+    <rect x="676" y="220" width="240" height="300" rx="14" fill="#082b3a" stroke="#22d3ee" stroke-width="2.5"/>
+    <text x="696" y="260" class="step">03 · 核心节点</text>
+    <text x="696" y="320" class="metric">2511</text>
+    <text x="696" y="348" class="label">个机制节点</text>
+    <text x="696" y="394" class="metric">76</text>
+    <text x="696" y="422" class="label">个原理族</text>
+    <text x="696" y="466" class="label">Markdown / JSON / JSONL</text>
+    <text x="696" y="500" class="muted">principles/CORE-NODES.*</text>
+  </g>
+  <g>
+    <rect x="978" y="220" width="320" height="300" rx="14" fill="#211b42" stroke="#a78bfa" stroke-width="2"/>
+    <text x="998" y="260" class="step">04 · 检索与关系</text>
+    <text x="998" y="320" class="metric">3375</text>
+    <text x="998" y="348" class="label">字段检索词</text>
+    <text x="998" y="394" class="metric">13165</text>
+    <text x="998" y="422" class="label">有向关系边</text>
+    <text x="998" y="466" class="label">前置 · 因果 · 变体 · 专门化</text>
+    <text x="998" y="500" class="muted">RETRIEVAL-INDEX / GRAPH</text>
+  </g>
+  <g>
+    <rect x="1360" y="220" width="248" height="300" rx="14" fill="#351829" stroke="#fb7185" stroke-width="2"/>
+    <text x="1380" y="260" class="step">05 · 使用入口</text>
+    <text x="1380" y="320" class="metric">MCP</text>
+    <text x="1380" y="350" class="label">search</text>
+    <text x="1380" y="382" class="label">read_principle</text>
+    <text x="1380" y="414" class="label">related_principles</text>
+    <text x="1380" y="466" class="label">人 / Agent / IDE</text>
+    <text x="1380" y="500" class="muted">mcp/server.py</text>
   </g>
 
-  <g transform="translate(660 140)">
-    <rect width="250" height="385" rx="22" fill="#162d50" stroke="url(#cyan)" stroke-width="3"/>
-    <text x="24" y="48" class="step">03 · 核心原理层</text>
-    <text x="24" y="102" class="metric">2511</text><text x="24" y="130" class="body">个机制节点</text>
-    <text x="24" y="178" class="body">76 个原理族</text><text x="24" y="206" class="body">五段式人类正文</text>
-    <text x="24" y="254" class="body">条件 · 观察 · 不变量</text><text x="24" y="282" class="body">推导 · 失效 · 适用范围</text>
-    <text x="24" y="334" class="small">CORE-NODES.json / JSONL / MD</text>
-  </g>
+  <!-- quality gate -->
+  <path d="M220 630V690H1460V630" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 8" marker-end="url(#arrow-amber)"/>
+  <rect x="220" y="690" width="1240" height="150" rx="18" fill="#111d31" stroke="#fbbf24" stroke-width="2"/>
+  <text x="252" y="734" class="step">质量门禁与发布结果</text>
+  <text x="252" y="772" class="note">publication_audit.py · selfcheck.py · CI</text>
+  <text x="252" y="806" class="label">重复 = 0　噪声命中 = 0　general.boundary = 0　机器字段完整度 = 2511 / 2511</text>
+  <text x="252" y="832" class="muted">公开树只留下可迁移原理；材料边界不会被默认检索和 MCP 读取。</text>
 
-  <g transform="translate(960 165)">
-    <rect width="250" height="335" rx="22" fill="#192548" stroke="#8a77c5" stroke-width="2"/>
-    <text x="24" y="46" class="step">04 · 索引与关系层</text>
-    <text x="24" y="96" class="metric">3,375</text><text x="24" y="124" class="body">字段检索词</text>
-    <text x="24" y="172" class="metric">13,165</text><text x="24" y="200" class="body">有向关系边</text>
-    <text x="24" y="248" class="body">前置 · 因果 · 变体</text><text x="24" y="276" class="body">专门化 · 字段加权</text>
-    <text x="24" y="316" class="small">RETRIEVAL-INDEX / GRAPH</text>
-  </g>
-
-  <g transform="translate(1260 190)">
-    <rect width="280" height="285" rx="22" fill="#101e35" stroke="#bd9663" stroke-width="2"/>
-    <text x="24" y="46" class="step">05 · 人与 Agent 接入层</text>
-    <text x="24" y="96" class="metric">MCP</text><text x="106" y="96" class="body">统一入口</text>
-    <text x="24" y="148" class="body">search → read_principle</text><text x="24" y="176" class="body">→ related_principles</text>
-    <text x="24" y="224" class="body">先检索原理，再重新验证</text>
-    <text x="24" y="252" class="small">mcp/server.py</text>
-  </g>
-
-  <g transform="translate(210 610)">
-    <rect width="1180" height="205" rx="24" fill="#101d30" stroke="url(#amber)" stroke-width="2"/>
-    <text x="34" y="46" class="step">公开读取边界：默认只读原理层；材料层只用于抽象、审计和离线追溯</text>
-    <text x="34" y="92" class="note">不再把 WP、Payload、脚本和题目结果当作知识节点</text>
-    <text x="34" y="132" class="body">质量门禁：2511 / 2511 节点具备机器语义字段 · general.boundary = 0 · 节点 ID 与关系图稳定</text>
-    <text x="34" y="166" class="small">阅读顺序：成立条件 → 原理 → 证据与推导 → 适用范围 → 相关节点</text>
-  </g>
-  <text x="72" y="914" class="small">实线：公开数据流　虚线：材料与质量审计回流　所有数字来自仓库当前发布文件</text>
+  <text x="70" y="888" class="muted">实线：公开数据流　虚线：本地材料回流与质量检查　所有统计来自当前发布文件</text>
 </svg>
