@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 430" role="img" aria-labelledby="title desc">
+  <title id="title">从观察到原理验证的读取路径</title>
+  <desc id="desc">人或 Agent 观察信号，检索机制节点，读取成立条件和不变量，再做目标环境验证。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1221"/><stop offset="1" stop-color="#171936"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54e8ff"/><stop offset=".5" stop-color="#9d7dff"/><stop offset="1" stop-color="#ffd47e"/></linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#72e6ff"/></marker>
+    <style>
+      .title{font:700 28px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#f7fbff}
+      .head{font:700 22px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#ffffff}
+      .body{font:400 15px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#a9bfd9}
+      .small{font:400 13px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#829fc1}
+    </style>
+  </defs>
+  <rect width="1500" height="430" rx="30" fill="url(#bg)"/>
+  <text x="64" y="58" class="title">同一个节点如何被人和 Agent 读取</text>
+  <path d="M150 215H1350" stroke="#2b3b5d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M150 215H1350" stroke="url(#line)" stroke-width="3" stroke-dasharray="14 18" marker-end="url(#arrow)">
+    <animate attributeName="stroke-dashoffset" from="0" to="-320" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#0e1c32" stroke-width="3">
+    <circle cx="190" cy="215" r="62" stroke="#55e9ff"/><circle cx="500" cy="215" r="62" stroke="#66d7ff"/><circle cx="810" cy="215" r="62" stroke="#a181ff"/><circle cx="1120" cy="215" r="62" stroke="#ffd178"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="190" y="208" class="head">观察</text><text x="190" y="236" class="body">输入 / 状态 / 边界</text>
+    <text x="500" y="208" class="head">检索</text><text x="500" y="236" class="body">标题 / 别名 / 信号</text>
+    <text x="810" y="208" class="head">读取</text><text x="810" y="236" class="body">条件 / 原理 / 不变量</text>
+    <text x="1120" y="208" class="head">验证</text><text x="1120" y="236" class="body">对照 / 适配 / 失效</text>
+  </g>
+  <g stroke="#6382a6" stroke-width="1.5" fill="none">
+    <path d="M190 145V105M500 145V105M810 145V105M1120 145V105"/><path d="M190 285V325M500 285V325M810 285V325M1120 285V325"/>
+  </g>
+  <g text-anchor="middle" class="small">
+    <text x="190" y="94">看见什么变化？</text><text x="500" y="94">属于哪类机制？</text><text x="810" y="94">什么条件必须成立？</text><text x="1120" y="94">换环境还成立吗？</text>
+    <text x="190" y="352">observe</text><text x="500" y="352">search</text><text x="810" y="352">reason</text><text x="1120" y="352">re-check</text>
+  </g>
+</svg>

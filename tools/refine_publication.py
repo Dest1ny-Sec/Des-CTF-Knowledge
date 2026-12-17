@@ -509,6 +509,16 @@ def render_markdown(nodes: list[dict]) -> None:
 
 
 def main() -> None:
+    # Keep the public language rebuild in one place.  The earlier implementation
+    # appended generic family contracts to source-shaped titles; v4 rewrites
+    # the same stable node inventory around mechanism boundaries and evidence.
+    from rewrite_principles_v4 import rebuild
+    rebuild()
+    return
+
+    # Legacy implementation retained below only as a historical reference.
+    # It is unreachable so future publication runs cannot recreate the old
+    # "锚点/目标实现必须" template language.
     data = json.loads(CORE.read_text(encoding="utf-8"))
     nodes = data.get("nodes", [])
     confidence = curated_confidence(nodes)

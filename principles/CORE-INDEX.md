@@ -1,6 +1,6 @@
 # 核心原理索引
 
-节点数：2511
+当前发布层：2511 个机制节点；正文只保留可迁移原理，不复制 WP、Payload 或脚本。
 
 | 原理族 | 节点数 |
 |---|---:|
@@ -84,4 +84,6 @@
 正文入口：[CORE-NODES.md](CORE-NODES.md)
 机器数据：[CORE-NODES.json](CORE-NODES.json) · [CORE-NODES.jsonl](CORE-NODES.jsonl)
 检索索引：[RETRIEVAL-INDEX.json](RETRIEVAL-INDEX.json) · [PRINCIPLE-GRAPH.json](PRINCIPLE-GRAPH.json)
+
+每个节点均按：案例范围 → 成立条件 → 原理 → 证据与推导 → 适用范围读取。
 
