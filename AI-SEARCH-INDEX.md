@@ -25,7 +25,7 @@
 | 关联图 | [principles/PRINCIPLE-GRAPH.json](principles/PRINCIPLE-GRAPH.json) | 同族、前置、因果、变体和专门化扩展 |
 | 结构契约 | [principles/SCHEMA.md](principles/SCHEMA.md) | 机器字段和关系语义 |
 | MCP | [mcp/server.py](mcp/server.py) | 给 Agent 调用 |
-| 研究台账 | [principles/2026-RESEARCH-LEDGER.md](principles/2026-RESEARCH-LEDGER.md) | 仅供审计，不作为正文检索层 |
+| 导入边界 | [materials/README.md](materials/README.md) | 原始材料不进入公开正文树 |
 
 ## MCP 工具
 

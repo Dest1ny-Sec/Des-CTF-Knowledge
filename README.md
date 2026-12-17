@@ -18,7 +18,7 @@ Des-CTF-Knowledge 面向 CTF 学习、出题研究和 AI Agent 检索。项目�
   <img src="https://img.shields.io/badge/CTF-principle--first-0f172a?style=flat-square" alt="principle first CTF knowledge base">
   <img src="https://img.shields.io/badge/nodes-2511-0ea5e9?style=flat-square" alt="2511 principle nodes">
   <img src="https://img.shields.io/badge/families-76-7c3aed?style=flat-square" alt="76 mechanism families">
-  <img src="https://img.shields.io/badge/graph-13161%20edges-f59e0b?style=flat-square" alt="13161 relation edges">
+  <img src="https://img.shields.io/badge/graph-13165%20edges-f59e0b?style=flat-square" alt="13165 relation edges">
   <img src="https://img.shields.io/badge/retrieval-field--aware-10b981?style=flat-square" alt="field aware retrieval">
 </p>
 
@@ -40,13 +40,13 @@ Des-CTF-Knowledge 面向 CTF 学习、出题研究和 AI Agent 检索。项目�
 | 原理族 | **76** |
 | 字段检索词 | **3375** |
 | 有向关系边 | **13165** |
-| 离线 WP 与研究材料 | **1669 份** |
-| WP → 原理追溯关系 | **6991 条** |
-| 2026 研究增量草稿 | **51 条** |
+| 原始 WP / Payload 是否进入发布树 | **否** |
+| 原理正文与机器字段 | **2511 / 2511** |
+| 公开导入材料 | **0（原始材料不提交）** |
 | 机器语义字段 | **2511 / 2511** |
 | `general.boundary` | **0** |
 
-离线材料用于抽象、审计和追溯，不会被默认 MCP 当作原理正文返回。
+原始材料不随公开发布树提交；默认 MCP 只读取结构化原理、字段索引和关系图。
 
 ## 真实数据架构
 
@@ -56,7 +56,7 @@ Des-CTF-Knowledge 面向 CTF 学习、出题研究和 AI Agent 检索。项目�
 
 图中的五层对应仓库中的真实文件：
 
-1. **离线材料层**：保存 WP、题解和研究材料，只提供机制线索。
+1. **导入边界**：原始 WP 和研究材料只在仓库外临时使用，不进入公开发布树。
 2. **原理抽象层**：清洗、去重、归族、剥离题名与固定值，生成五段式节点。
 3. **核心原理层**：发布 2511 个节点，每个节点包含人类正文和机器语义字段。
 4. **索引与关系层**：生成字段感知检索索引，以及前置、因果、变体、专门化关系。
@@ -119,7 +119,7 @@ python3 mcp/server.py
 | [principles/PRINCIPLE-GRAPH.json](principles/PRINCIPLE-GRAPH.json) | 有向机制关系图 |
 | [principles/SCHEMA.md](principles/SCHEMA.md) | 节点、关系和检索契约 |
 | [mcp/server.py](mcp/server.py) | Agent 接入网关 |
-| [principles/2026-RESEARCH-LEDGER.md](principles/2026-RESEARCH-LEDGER.md) | 研究增量和导入边界 |
+| [materials/README.md](materials/README.md) | 原始材料不进入发布树的说明 |
 
 ## 设计边界
 

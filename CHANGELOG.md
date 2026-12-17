@@ -7,10 +7,11 @@
 - README 改为纯文字数据说明，移除无文字的 PNG/GIF 和旧版装饰图，只保留带真实数字、文件路径和读取路径的 `architecture-text.svg` 与 `retrieval-flow-text.svg`。
 - 同步更新原理库入口、AI 检索入口和发布说明，明确材料层与默认 MCP 正文层的边界。
 - 按新正文重建字段索引与关系图：3375 个检索词、13165 条有向关系边。
+- 将旧版 WP 原文、Payload、附件、来源台账和逐条证据映射移出公开发布树，仓库现在只保留结构化原理、索引、关系图和导入边界说明。
 
 ## 3.9.0 — 2026-12-17
 
-- 重做 README：恢复 CTF 知识库定位，补充 1669 份 WP 原料、6991 条离线追溯关系和 2026 增量材料，并加入真实数据流架构图、关系图和动态流程素材。
+- 重做 README：恢复 CTF 知识库定位，补充当前原理节点、检索关系和导入边界，并加入真实数据流架构图与读取流程图。
 - 固定“原理节点 + 机器语义层 + 稀疏关系图 + 材料追溯层”的知识库结构，并新增 [原则结构契约](principles/SCHEMA.md)。
 - 为 2511 个节点补充 `ontology`、`observables`、`invariants`、`failure_modes`、`not_applicable_when` 和 `retrieval_summary`，人类 Markdown 仍保持五段式。
 - 将检索索引升级到 schema v4，MCP `search` 返回字段级命中信息；`related_principles` 支持关系类型筛选。

@@ -32,9 +32,9 @@
   <g transform="translate(60 190)">
     <rect width="250" height="285" rx="22" fill="#101e35" stroke="#557795" stroke-width="2"/>
     <text x="24" y="46" class="step">01 · 离线材料层</text>
-    <text x="24" y="95" class="metric">1669 份</text><text x="24" y="124" class="body">WP / 题解 / 研究材料</text>
-    <text x="24" y="172" class="body">只作抽象输入</text><text x="24" y="200" class="body">不进入默认检索正文</text>
-    <text x="24" y="248" class="small">materials/ · 2026 intake</text>
+    <text x="24" y="95" class="metric">不提交</text><text x="24" y="124" class="body">WP / 题解 / Payload</text>
+    <text x="24" y="172" class="body">只在仓库外临时导入</text><text x="24" y="200" class="body">不进入公开发布树</text>
+    <text x="24" y="248" class="small">本地导入边界 · 不提交</text>
   </g>
 
   <g transform="translate(360 165)">
